@@ -1,3 +1,6 @@
+# Inleiding
+Om een software architectuur te kunnen visualiseren wordt er gebruik gemaakt van een C4 model. Dit wordt gedaan door een verzameling van Context, Container, Component en Code diagrammen te maken. Dit is waar het C4-model zijn naam aan ontleent.
+
 # Gedistribueerd
 Een gedistribueerd systeem is een systeem waarvan de componenten zich op verschillende netwerkcomputers bevinden, die communiceren en hun acties coördineren door berichten aan elkaar door te geven. De componenten werken met elkaar samen om een gemeenschappelijk doel te bereiken.
 ![](https://github.com/EmirhanDemirci/Spotifree-RestApi/blob/master/spotifree/images/Spotifree%20structure%20V2.png)
