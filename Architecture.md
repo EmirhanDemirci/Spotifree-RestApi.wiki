@@ -24,4 +24,4 @@ In de database layer worden de CRUD-Operations uitgevoerd (Create – Read – U
 
 ## Code (Level 4)
 
-https://github.com/EmirhanDemirci/Spotifree-RestApi/blob/master/spotifree/images/ERD%20Spotifree.png
+![](https://github.com/EmirhanDemirci/Spotifree-RestApi/blob/master/spotifree/images/ERD%20Spotifree.png)
