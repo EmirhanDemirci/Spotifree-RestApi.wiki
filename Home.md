@@ -5,9 +5,13 @@ SpotiFree is een platform speciaal gericht voor muziekliefhebbers. De doel van d
 
 ## Functies
 **User systeem**
-1. Profiel
+1. Register
+2. Login
+3. Profiel
 
 **Spotifree systeem**
-1. Playlists toevoegen
+1. Muziek Discoveren
 2. Muziek leuk vinden
-3. Zelf een muziek maken
+3. Playlists toevoegen
+4. Artiesten toevoegen 
+5. Zelf een muziek maken
