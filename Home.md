@@ -3,7 +3,7 @@ SpotiFree is een platform speciaal gericht voor muziekliefhebbers. De doel van d
 
 ![](https://github.com/EmirhanDemirci/Spotifree-RestApi/blob/master/spotifree/images/spotify%20image.png)
 
-## Functies
+## Algemene Functies
 **User systeem**
 1. Register
 2. Login
